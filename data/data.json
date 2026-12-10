@@ -1,0 +1,86 @@
+[
+  {
+    "title": "Guidelines for Human-AI Interaction",
+    "author": "Saleema Amershi и соавторы",
+    "doi": "10.1145/3290605.3300233",
+    "published": [
+      2019
+    ],
+    "citations": null,
+    "keywords": [
+      "ИИ",
+      "дизайн",
+      "интерфейсы"
+    ]
+  },
+  {
+    "title": "On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?",
+    "author": "Emily M. Bender, Timnit Gebru, Angelina McMillan-Major, Shmargaret Shmitchell",
+    "doi": "10.1145/3442188.3445922",
+    "published": [
+      2021
+    ],
+    "citations": null,
+    "keywords": [
+      "ИИ",
+      "языковые модели",
+      "этика"
+    ]
+  },
+  {
+    "title": "Model Cards for Model Reporting",
+    "author": "Margaret Mitchell и соавторы",
+    "doi": "10.1145/3287560.3287596",
+    "published": [
+      2019
+    ],
+    "citations": null,
+    "keywords": [
+      "ИИ",
+      "документация",
+      "машинное обучение"
+    ]
+  },
+  {
+    "title": "Datasheets for Datasets",
+    "author": "Timnit Gebru и соавторы",
+    "doi": "10.1145/3458723",
+    "published": [
+      2021
+    ],
+    "citations": null,
+    "keywords": [
+      "данные",
+      "ИИ",
+      "этика"
+    ]
+  },
+  {
+    "title": "Generative AI enhances individual creativity but reduces the collective diversity of novel content",
+    "author": "Anil R. Doshi, Oliver P. Hauser",
+    "doi": "10.1126/sciadv.adn5290",
+    "published": [
+      2024
+    ],
+    "citations": null,
+    "keywords": [
+      "ИИ",
+      "дизайн",
+      "творчество"
+    ]
+  },
+  {
+    "title": "Experimental evidence on the productivity effects of generative artificial intelligence",
+    "author": "Shakked Noy, Whitney Zhang",
+    "doi": "10.1126/science.adh2586",
+    "published": [
+      2023
+    ],
+    "citations": null,
+    "keywords": [
+      "ИИ",
+      "работа",
+      "производительность"
+    ]
+  }
+]

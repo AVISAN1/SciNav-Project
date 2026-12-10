@@ -1,3 +1,9 @@
+:root {
+    --accent: #4A3831;
+    --surface-muted: #EBE2D2;
+    --page-background: #F2ECE3;
+}
+
 
 @font-face {
     font-family: "CormorantGaramond";
@@ -25,7 +31,7 @@ body {
 }
 
 .Main-body {
-    background-color: #F2ECE3;
+    background-color: var(--page-background);
 }
 
 .Foot {
@@ -44,7 +50,7 @@ body {
     min-height: 172px;
     border-radius: 24px;
     margin-top: 50px;
-    border: 2px solid #EBE2D2;
+    border: 2px solid var(--surface-muted);
     padding-bottom: 20px;
 }
 
@@ -76,9 +82,9 @@ body {
 }
 
 .Content-main button{
-    background-color: #EBE2D2;
+    background-color: var(--surface-muted);
     border-radius: 10px;
-    border: #EBE2D2;
+    border: var(--surface-muted);
 }
 
 .Head img{
@@ -88,7 +94,7 @@ body {
 .Content-main input{
     padding: 50px;
     border-radius: 73px;
-    border: #4A3831;
+    border: var(--accent);
     font-size: 100px;
 }
 
@@ -106,9 +112,6 @@ body {
     background-color: #F9F3E9;
 }
 
-.Content-main input:focus {
-    outline: none;
-}
 
 .Filters{
     display: flex;
@@ -125,7 +128,7 @@ body {
 
 
 .Content-main .main-button {
-    background-color: #4A3831;
+    background-color: var(--accent);
     color: white;
 
 }
@@ -152,7 +155,7 @@ header a{
     display: flex;
 }
 
-.Card-Head h5{
+.Card-Head .Card-title{
     display: flex;
     padding-left: 30px;
     padding-right: 30px;
@@ -186,6 +189,7 @@ header a{
 .Content-main .Under {
     color: #000000;
     font-size: 30px;
+    font-weight: 400;
 }
 
 .Content-main .Filters{
@@ -194,11 +198,10 @@ header a{
 }
 
 .Content-main input {
-    border: 3px solid #4A3831;
-    border-width: 5x;
-    border-top: 60px solid #4A3831;
-    border-left:10px solid #4A3831;
-    border-right:10px solid #4A3831;
+    border: 3px solid var(--accent);
+    border-top: 60px solid var(--accent);
+    border-left:10px solid var(--accent);
+    border-right:10px solid var(--accent);
 }
 
 .Content-main .Filters{
@@ -223,12 +226,12 @@ header a{
 }
 
 .Content-main .main-button:hover{
-    background-color: #EBE2D2;
+    background-color: var(--surface-muted);
     color: #000000;
     cursor: pointer;
 }
 
-.Content-main section{
+.Content-main .Intro{
     margin-bottom: 200px;
 }
 
@@ -238,7 +241,7 @@ header a{
 }
 
 .Filters button:hover{
-    background-color: #4A3831;
+    background-color: var(--accent);
     color: #FFFFFF;
     cursor: pointer;
 }
@@ -247,7 +250,7 @@ header a{
     display: block;
 }
 
-.text-head h6{
+.text-head .Author{
     padding-left: 30px;
 }
 
@@ -301,7 +304,7 @@ header a{
     border-radius: 14px;
     width: 54px;
     height: 54px;
-    background-color: #4A3831;
+    background-color: var(--accent);
 }
 
 .Score{
@@ -309,22 +312,22 @@ header a{
 }
 
 .Main-input-block{
-    border-bottom: 40px solid #4A3831;
+    border-bottom: 40px solid var(--accent);
     border-width: 13px;
     border-radius: 73px;
-    border-left: 13px solid #4A3831;
-    border-right: 13px solid #4A3831;
-    border-top: 13px solid #4A3831;
+    border-left: 13px solid var(--accent);
+    border-right: 13px solid var(--accent);
+    border-top: 13px solid var(--accent);
 }
 
 .Under-buttons .Export:hover{
-    background-color: #4A3831;
+    background-color: var(--accent);
     color: #ffffff;
     cursor: pointer;
 }
 
 .Under-buttons .add:hover{
-    background-color: #4A3831;
+    background-color: var(--accent);
     color: #ffffff;
     cursor: pointer;
 }
@@ -365,7 +368,7 @@ header a{
 }
 
 .Main-input {
-    background-color: #4A3831;
+    background-color: var(--accent);
     border-radius: 30px;
 }
 
@@ -407,7 +410,7 @@ header a{
     list-style: none;
     white-space: nowrap;
     padding: 8px 12px;
-    border: 1px solid #4A3831;
+    border: 1px solid var(--accent);
     border-radius: 10px;
     font-family: Arial, sans-serif;
 }
@@ -423,7 +426,7 @@ header a{
     box-sizing: border-box;
     padding: 16px;
     background: #fff;
-    border: 1px solid #EBE2D2;
+    border: 1px solid var(--surface-muted);
     border-radius: 12px;
     box-shadow: 0 5px 18px #0002;
     font-family: Arial, sans-serif;
@@ -443,8 +446,8 @@ header a{
 .Sources-panel button {
     cursor: pointer;
     padding: 6px 10px;
-    background: #EBE2D2;
-    border: 1px solid #EBE2D2;
+    background: var(--surface-muted);
+    border: 1px solid var(--surface-muted);
     border-radius: 8px;
 }
 
@@ -485,7 +488,7 @@ header a{
     .Navigation .registration {
         padding: 7px;
         color: #fff;
-        background: #4A3831;
+        background: var(--accent);
         border-radius: 6px;
     }
 
@@ -510,14 +513,14 @@ header a{
         flex-direction: column;
     }
 
-    .Content-main > section { order: 0; }
+    .Content-main > .Intro { order: 0; }
     .Content-main > .Filters { order: 1; }
-    .Content-main > .Main-input-block { order: 2; }
-    .Content-main > .Cards { order: 3; }
+    .Content-main > .Search-section { order: 2; }
+    .Content-main > .Results-section { order: 3; }
     .Content-main > .Foot { order: 4; }
 
     /* Заголовок и главная кнопка */
-    .Content-main > section {
+    .Content-main > .Intro {
         margin: 0;
         padding: 60px 16px 0;
     }
@@ -565,7 +568,7 @@ header a{
 
     .Filters button[aria-pressed="true"] {
         color: #fff;
-        background: #4A3831;
+        background: var(--accent);
     }
 
     /* Поле поиска */
@@ -576,7 +579,7 @@ header a{
         padding-top: 30px;
         border-width: 4px;
         border-radius: 21px;
-        background: #4A3831;
+        background: var(--accent);
         overflow: hidden;
     }
 
@@ -593,7 +596,7 @@ header a{
 
     .Search {
         padding: 4px 8px;
-        border-top: 1px solid #4A3831;
+        border-top: 1px solid var(--accent);
         background: #F9F3E9;
     }
 
@@ -633,8 +636,8 @@ header a{
     .Card-Head { gap: 6px; padding: 7px; }
     .Card img { width: 30px; height: 30px; flex-shrink: 0; }
     .text-head { min-width: 0; overflow-wrap: anywhere; }
-    .Card-Head h5 { padding: 0; font-size: clamp(10px, 3.2vw, 16px); }
-    .text-head h6 { margin: 3px 0 0; padding: 0; font-size: 10px; }
+    .Card-Head .Card-title { padding: 0; font-size: clamp(10px, 3.2vw, 16px); }
+    .text-head .Author { margin: 3px 0 0; padding: 0; font-size: 10px; }
 
     .Card .Under-buttons {
         flex-wrap: wrap;
@@ -672,4 +675,26 @@ header a{
     font: 24px Arial, sans-serif;
     text-align: center;
     text-decoration: none;
+}
+:where(a, button, summary, input):focus-visible {
+    outline: 3px solid #185a9d;
+    outline-offset: 3px;
+}
+
+.Content-main input:focus-visible { outline-offset: -5px; }
+.Content-main .Filters { flex-wrap: wrap; }
+.Filters button[aria-pressed="true"] { color: #fff; background: var(--accent); }
+.Navigation a[aria-disabled="true"] { opacity: .7; }
+.Search-section { min-width: 0; }
+#main-input { scroll-margin-top: 20px; }
+#search-status { margin: 20px 16px 0; text-align: center; font-family: Arial, sans-serif; }
+.Cards .Empty-results { margin: 0; font-family: Arial, sans-serif; }
+.Card-title a { color: inherit; text-decoration: none; }
+.Card-title a[href]:hover { text-decoration: underline; }
+.Card .text-head { min-width: 0; overflow-wrap: anywhere; }
+.Card img { flex-shrink: 0; }
+.Content-footer { margin: 0; }
+
+@media (max-width: 1000px) {
+    .Sources-panel { width: min(330px, calc(100vw - 42px)); }
 }

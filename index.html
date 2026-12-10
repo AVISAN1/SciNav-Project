@@ -1,25 +1,20 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0", user-scalable=no">
-    <title>Document</title>
-    <link rel="stylesheet" href="CSS\style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SciNav</title>
+    <link rel="icon" href="./assets/images/SciNav.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./css/style.css">
     <script type="module" src="./js/script.js"></script>
 </head>
 <body class="Main-body">
     <header class="Head">
         <nav class="Navigation">
-            <img src="assets\images\SciNav.svg">
+            <img src="./assets/images/SciNav.svg" alt="SciNav">
             <div class="Nav-button">
                 <a class="About-a-project" href="#Foot">
                     О проекте
-                </a>
-                <a class="Login" href="">
-                    Войти
-                </a>
-                <a class="registration" href="">
-                    Зарегистрируйтесь
                 </a>
             </div>
             <details class="Sources-menu" id="sources-menu">
@@ -34,43 +29,63 @@
         </nav>
     </header>
     <main class="Content-main">
-            <section>
+            <section class="Intro" aria-label="О сервисе">
                 <h1>
                     Хватит искать <br> источники вручную
                 </h1>
-                <h5 class="Under">
+                <p class="Under">
                     От темы до готового списка литературы — без ручного поиска по десяткам баз.
-                </h5>
+                </p>
                 
                 <a class="main-button" href="#main-input">Попробуйте сейчас</a>
             </section>
-            <div class="Main-input-block">
+            <section class="Search-section" aria-label="Поиск публикаций">
+            <form class="Main-input-block" id="search-form">
                 <div class="Main-input" id="main-input">
-                    <input id="1">
+                    <input id="search-input" name="query" type="search" aria-label="Тема поиска" placeholder="Например, влияние ИИ на дизайн">
                 </div>
                 <div class="Search">
-                    <button id="2">
-                        <img src="assets\images\Group_1.svg">
+                    <button id="search-button" type="submit" aria-label="Найти публикации">
+                        <img src="./assets/images/Group_1.svg" alt="">
                     </button>
                 </div>
-            </div>
-        <nav class="Filters">
+            </form>
+            </section>
+        <nav class="Filters" aria-label="Фильтры публикаций">
             <button>Все</button>
             <button>Популярное</button>
             <button>Новое</button>
             <button>По дате</button>
             <button>По релевантности</button>
         </nav>
-        <div class="Cards">
-        </div>
+        <section class="Results-section" aria-label="Результаты поиска">
+            <p id="search-status" role="status"></p>
+            <div class="Cards"></div>
+        </section>
         <footer class="Foot" id="Foot">
             <div class="text-footer">
                 <h4 class="Font-footer">О проекте</h4>
-                <p5 class="Content-footer">SciNav — навигатор по научным источникам для курсовых, дипломов и статей. 
+                <p class="Content-footer">SciNav — навигатор по научным источникам для курсовых, дипломов и статей. 
                     Подбираем релевантные публикации по теме и помогаем оформить список 
-                    литературы без часов ручного поиска.</p5>
+                    литературы без часов ручного поиска.</p>
             </div>
         </footer>
     </main>
+    <template id="card-template">
+        <article class="Card">
+            <div class="Card-Head">
+                <img src="./assets/images/Image%20tile.svg" alt="">
+                <div class="text-head">
+                    <h3 class="Card-title"><a target="_blank" rel="noopener"></a></h3>
+                    <p class="Author"></p>
+                </div>
+            </div>
+            <div class="Under-buttons">
+                <button type="button" class="add">Добавить в таблицу</button>
+                <button type="button" class="Export">Экспорт</button>
+                <span class="Score"></span>
+            </div>
+        </article>
+    </template>
 </body>
 </html>
