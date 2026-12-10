@@ -1,3 +1,4 @@
+
 @font-face {
     font-family: "CormorantGaramond";
     src: url("../assets/fonts/CormorantGaramond-VariableFont_wght.ttf") format("truetype");
@@ -449,3 +450,226 @@ header a{
 
 .Sources-panel li button { margin-left: 8px; }
 .Sources-panel button:disabled { cursor: default; opacity: .55; }
+
+@media (max-width: 1000px) {
+    /* Шапка */
+    .Head {
+        height: auto;
+    }
+
+    .Navigation {
+        display: grid;
+        grid-template-columns: auto auto minmax(0, 1fr);
+        gap: 6px;
+        min-height: 60px;
+        padding: 8px 12px;
+    }
+
+    .Navigation > img {
+        grid-column: 2;
+        grid-row: 1;
+        width: clamp(52px, 16vw, 82px);
+    }
+
+    .Nav-button {
+        grid-column: 3;
+        grid-row: 1;
+        justify-content: flex-end;
+        gap: 8px;
+        margin: 0;
+    }
+
+    .Navigation .About-a-project { display: none; }
+    .Navigation a { font-size: clamp(11px, 3.8vw, 16px); }
+
+    .Navigation .registration {
+        padding: 7px;
+        color: #fff;
+        background: #4A3831;
+        border-radius: 6px;
+    }
+
+    .Sources-menu {
+        grid-column: 1;
+        grid-row: 1;
+        margin: 0;
+    }
+
+    .Sources-menu summary {
+        padding: 6px 0;
+        border: 0;
+        font-size: 0;
+    }
+
+    .Sources-menu summary > [aria-hidden="true"] { font-size: 20px; }
+    .Sources-panel { left: 0; right: auto; }
+
+    /* Порядок блоков */
+    .Content-main {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .Content-main > section { order: 0; }
+    .Content-main > .Filters { order: 1; }
+    .Content-main > .Main-input-block { order: 2; }
+    .Content-main > .Cards { order: 3; }
+    .Content-main > .Foot { order: 4; }
+
+    /* Заголовок и главная кнопка */
+    .Content-main > section {
+        margin: 0;
+        padding: 60px 16px 0;
+    }
+
+    .Content-main h1 {
+        display: block;
+        margin: 0;
+        font-size: clamp(25px, 8.7vw, 54px);
+        line-height: 1.05;
+    }
+
+    .Content-main .Under {
+        max-width: 30ch;
+        margin: 10px auto 14px;
+        font-size: clamp(13px, 4vw, 20px);
+        line-height: 1.35;
+    }
+
+    .Content-main .main-button {
+        width: min(100%, 360px);
+        padding: 14px 10px;
+        font-size: clamp(18px, 6vw, 26px);
+    }
+
+    /* Фильтры над поиском */
+    .Content-main .Filters {
+        display: grid;
+        grid-template-columns: 2fr 1fr 3fr;
+        gap: 8px;
+        width: min(calc(100% - 34px), 540px);
+        margin: 18px auto 0;
+        padding: 0;
+        border: 0;
+    }
+
+    .Filters button {
+        min-width: 0;
+        padding: 9px 5px;
+        font-size: clamp(12px, 4vw, 16px);
+    }
+
+    .Filters button:nth-child(2) { grid-column: 2 / 4; }
+    .Filters button:nth-child(3),
+    .Filters button:nth-child(5) { grid-column: 1 / 3; }
+
+    .Filters button[aria-pressed="true"] {
+        color: #fff;
+        background: #4A3831;
+    }
+
+    /* Поле поиска */
+    .Main-input-block {
+        box-sizing: border-box;
+        width: min(calc(100% - 28px), 610px);
+        margin: 56px auto 0;
+        padding-top: 30px;
+        border-width: 4px;
+        border-radius: 21px;
+        background: #4A3831;
+        overflow: hidden;
+    }
+
+    .Content-main input {
+        box-sizing: border-box;
+        width: 100%;
+        min-width: 0;
+        height: 85px;
+        padding: 12px;
+        border: 0;
+        border-radius: 14px 14px 0 0;
+        font-size: clamp(14px, 5vw, 21px);
+    }
+
+    .Search {
+        padding: 4px 8px;
+        border-top: 1px solid #4A3831;
+        background: #F9F3E9;
+    }
+
+    .Search button {
+        width: 30px;
+        height: 30px;
+        margin: 0;
+        padding: 0;
+        border-radius: 50%;
+    }
+
+    .Search button img {
+        display: block;
+        width: 22px;
+        height: 22px;
+        margin: auto;
+        border-radius: 50%;
+    }
+
+    /* Карточки */
+    .Cards {
+        display: grid;
+        gap: 10px;
+        width: min(calc(100% - 48px), 610px);
+        margin: 32px auto;
+    }
+
+    .Card {
+        box-sizing: border-box;
+        width: 100%;
+        min-height: 0;
+        margin: 0;
+        padding-bottom: 6px;
+        border-radius: 10px;
+    }
+
+    .Card-Head { gap: 6px; padding: 7px; }
+    .Card img { width: 30px; height: 30px; flex-shrink: 0; }
+    .text-head { min-width: 0; overflow-wrap: anywhere; }
+    .Card-Head h5 { padding: 0; font-size: clamp(10px, 3.2vw, 16px); }
+    .text-head h6 { margin: 3px 0 0; padding: 0; font-size: 10px; }
+
+    .Card .Under-buttons {
+        flex-wrap: wrap;
+        gap: 4px;
+        padding: 0 6px;
+    }
+
+    .Under-buttons .add,
+    .Under-buttons .Export {
+        width: auto;
+        min-width: 0;
+        height: auto;
+        min-height: 20px;
+        margin: 0;
+        padding: 3px 5px;
+        border-radius: 4px;
+        font-size: 10px;
+    }
+
+    .Under-buttons .Score { font-size: 14px; }
+
+    /* Подвал */
+    .Foot { padding: 24px clamp(20px, 10vw, 52px) 30px; }
+    .Foot .Font-footer { display: none; }
+    .Foot .Content-footer { font-size: clamp(15px, 5vw, 20px); line-height: 1.4; }
+}
+
+.main-button {
+    display: block;
+    width: fit-content;
+    box-sizing: border-box;
+    margin: 0 auto;
+    padding: 30px 50px;
+    border-radius: 10px;
+    font: 24px Arial, sans-serif;
+    text-align: center;
+    text-decoration: none;
+}

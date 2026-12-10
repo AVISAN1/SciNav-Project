@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0", user-scalable=no">
     <title>Document</title>
     <link rel="stylesheet" href="CSS\style.css">
     <script type="module" src="./js/script.js"></script>
@@ -12,14 +12,14 @@
         <nav class="Navigation">
             <img src="assets\images\SciNav.svg">
             <div class="Nav-button">
-                <a class="About-a-project" href="">
+                <a class="About-a-project" href="#Foot">
                     О проекте
                 </a>
                 <a class="Login" href="">
                     Войти
                 </a>
                 <a class="registration" href="">
-                    Зарегистрируйтесm
+                    Зарегистрируйтесь
                 </a>
             </div>
             <details class="Sources-menu" id="sources-menu">
@@ -42,10 +42,10 @@
                     От темы до готового списка литературы — без ручного поиска по десяткам баз.
                 </h5>
                 
-                <button class="main-button">Попробуйте сейчас</button>
+                <a class="main-button" href="#main-input">Попробуйте сейчас</a>
             </section>
             <div class="Main-input-block">
-                <div class="Main-input">
+                <div class="Main-input" id="main-input">
                     <input id="1">
                 </div>
                 <div class="Search">
@@ -63,7 +63,7 @@
         </nav>
         <div class="Cards">
         </div>
-        <footer class="Foot">
+        <footer class="Foot" id="Foot">
             <div class="text-footer">
                 <h4 class="Font-footer">О проекте</h4>
                 <p5 class="Content-footer">SciNav — навигатор по научным источникам для курсовых, дипломов и статей. 
